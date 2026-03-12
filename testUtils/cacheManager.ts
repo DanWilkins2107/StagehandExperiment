@@ -15,6 +15,7 @@ interface ActionCache {
 class CacheManager {
     private cachePath: string;
     private cache: ActionCache;
+    private _backup: ActionCache = {};
 
     constructor(cachePath = path.join(__dirname, "cache", "actionCache.json")) {
         this.cachePath = cachePath;
@@ -52,7 +53,27 @@ class CacheManager {
         this.cache[uuid] = { uuid, description, result };
         this.save();
     }
+
+    delete(uuid: string): void {
+        delete this.cache[uuid];
+        this.save();
+    }
+
+    backup(): void {
+        this._backup = JSON.parse(JSON.stringify(this.cache));
+    }
+
+    clearEntries(): void {
+        this.cache = {};
+        this.save();
+    }
+
+    restore(): void {
+        this.cache = this._backup;
+        this.save();
+    }
 }
 
 export { CacheManager };
+export const cacheManager = new CacheManager();
 export type { CacheEntry, ActionCache };

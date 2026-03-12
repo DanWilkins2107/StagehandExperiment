@@ -1,15 +1,32 @@
 {
-  "a1b2c3d4-0000-0000-0000-000000000001": {
-    "uuid": "a1b2c3d4-0000-0000-0000-000000000001",
-    "description": "click the Increment button",
+  "c8f1e2a3-4b5d-4c6e-9f0a-1b2c3d4e5f6a": {
+    "uuid": "c8f1e2a3-4b5d-4c6e-9f0a-1b2c3d4e5f6a",
+    "description": "click the Increment by 1 button",
     "result": {
       "success": true,
-      "message": "Action [click] performed successfully on selector: xpath=/html[1]/body[1]/main[1]/button[1]",
-      "actionDescription": "Increment button that increases the counter value",
+      "message": "Action [click] performed successfully on selector: xpath=/html[1]/body[1]/main[1]/button[2]",
+      "actionDescription": "Button labeled 'Increment the count by 1' which increments the counter by 1",
       "actions": [
         {
-          "selector": "xpath=/html[1]/body[1]/main[1]/button[1]",
-          "description": "Increment button that increases the counter value",
+          "selector": "xpath=/html[1]/body[1]/main[1]/button[2]",
+          "description": "Button labeled 'Increment the count by 1' which increments the counter by 1",
+          "method": "click",
+          "arguments": []
+        }
+      ]
+    }
+  },
+  "d7e8f9a0-1b2c-4d3e-8f4a-5b6c7d8e9f0b": {
+    "uuid": "d7e8f9a0-1b2c-4d3e-8f4a-5b6c7d8e9f0b",
+    "description": "click the Increment by 2 button",
+    "result": {
+      "success": true,
+      "message": "Action [click] performed successfully on selector: xpath=/html[1]/body[1]/main[1]/button[3]",
+      "actionDescription": "button: Up the count by 2",
+      "actions": [
+        {
+          "selector": "xpath=/html[1]/body[1]/main[1]/button[3]",
+          "description": "button: Up the count by 2",
           "method": "click",
           "arguments": []
         }
