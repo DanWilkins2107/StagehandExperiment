@@ -1,0 +1,19 @@
+{
+  "a1b2c3d4-0000-0000-0000-000000000001": {
+    "uuid": "a1b2c3d4-0000-0000-0000-000000000001",
+    "description": "click the Increment button",
+    "result": {
+      "success": true,
+      "message": "Action [click] performed successfully on selector: xpath=/html[1]/body[1]/main[1]/button[1]",
+      "actionDescription": "Increment button that increases the counter value",
+      "actions": [
+        {
+          "selector": "xpath=/html[1]/body[1]/main[1]/button[1]",
+          "description": "Increment button that increases the counter value",
+          "method": "click",
+          "arguments": []
+        }
+      ]
+    }
+  }
+}
